@@ -1,0 +1,6 @@
+{
+  "name": "King Grill — Menu & QR Codes",
+  "description": "Carte numérique interactive et générateur de QR codes téléchargeables pour le restaurant King Grill Lounge & Steak House.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
